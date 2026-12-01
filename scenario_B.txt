@@ -1,0 +1,7 @@
+# Scenario B - Emergency Insertion
+
+LOAD airport_flights.csv
+CHECK_CONFLICT R1 "2026-11-27 09:00" "2026-11-27 09:05"
+EMERGENCY_INSERT
+EMERGENCY_INSERT ACCEPT
+STATS
